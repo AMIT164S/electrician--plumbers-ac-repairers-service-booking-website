@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GharSeva</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🏠 GharSeva</h1>
+    <p>घर की हर सेवा, एक क्लिक पर</p>
+    <p>Every Home Service, One Click Away</p>
+</header>
+
+<!-- Service Area & Trust Section -->
+<section class="service-area">
+
+    <p class="location">
+        📍 Available in Kharar, Sunny Enclave, Landran, Kurali & Nearby Areas
+    </p>
+
+    <div class="trust-points">
+        <span>✅ Pay Only After Work Is Completed</span>
+        <span>✅ Same Day Service Available</span>
+        <span>✅ Trusted Local Professionals</span>
+    </div>
+
+</section>
+
+<div class="services">
+
+    <div class="card" onclick="selectService('Electrician / बिजली मिस्त्री')">
+        <div class="icon">🔌</div>
+        <h2>Electrician</h2>
+        <p>बिजली मिस्त्री</p>
+    </div>
+
+    <div class="card" onclick="selectService('Plumber / प्लम्बर')">
+        <div class="icon">🔧</div>
+        <h2>Plumber</h2>
+        <p>प्लम्बर</p>
+    </div>
+
+    <div class="card" onclick="selectService('AC Repair / एसी रिपेयर')">
+        <div class="icon">❄️</div>
+        <h2>AC Repair</h2>
+        <p>एसी रिपेयर</p>
+    </div>
+
+    <section id="bookingForm">
+
+        <h2>सेवा बुक करें | Book Service</h2>
+
+        <form id="serviceForm">
+
+            <input
+            type="text"
+            id="name"
+            placeholder="नाम / Name"
+            required>
+
+            <input
+            type="tel"
+            id="phone"
+            placeholder="मोबाइल नंबर / Mobile Number"
+            required>
+
+            <input
+            type="text"
+            id="service"
+            placeholder="Selected Service"
+            readonly>
+
+            <button type="submit">
+                WhatsApp पर संदेश भेजें
+            </button>
+
+        </form>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
